@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {
+      "pathPattern": "/*",
+      "apiPath": "https://meer9374-a11y.github.io/solsplit-pay/"
+    }
+  ]
+}
